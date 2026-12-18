@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>rancher/renovate-config//default#release", "github>rancher/renovate-config//rancher-main#release"],
+  "extends": ["github>rancher/renovate-config//default#release", "github>rancher/renovate-config//rancher-main#release", "github>rancher/renovate-config//automerge#release"],
   "baseBranchPatterns": ["main"],
   "ignoreDeps": [
     "github.com/rancher/lasso"
